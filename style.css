@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+:root {
+    --black: #000000;
+    --white: #FFFFFF;
+    --dark-400: #212121;
+    --dark-300: #2f2f2f;
+    --light-300: #E5E5E5;
+    --text-muted: #9A9A9A;
+    --grey-200: #6C6C6C;
+}
+
+a {
+    text-decoration: none;
+    color: var(--white);
+    cursor: pointer;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+
+
+.btn {
+    border: none;
+    border-radius: 999px;
+    padding: 11px 22px;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 13px;
+    cursor: pointer;
+    transition: 300ms linear;
+}
+
+.btn i {
+    margin-left: 6px;
+}
+
+.btn-dark {
+    background-color: var(--dark-400);
+    color: var(--white);
+}
+
+.btn-dark:hover {
+    background-color: var(--dark-300);
+}
+
+.btn-light {
+    background-color: var(--white);
+    color: var(--black);
+}
+
+.btn-light:hover {
+    background-color: var(--light-300);
+}
