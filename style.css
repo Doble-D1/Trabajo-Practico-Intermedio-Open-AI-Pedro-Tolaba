@@ -424,6 +424,18 @@ body {
     }
 }
 
+@media (max-width: 768px) {
+    .header__content {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header__nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
 @media screen and (max-width: 765px) {
     .header__actions {
         display: none;
