@@ -24,14 +24,19 @@ a {
     cursor: pointer;
 }
 
+img {
+    max-width: 100%;
+}
+
 body {
     background-color: var(--black);
     color: var(--white);
 }
 
-
-
 .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border: none;
     border-radius: 999px;
     padding: 11px 22px;
@@ -76,6 +81,7 @@ body {
 .header__content {
     width: 100%;
     max-width: 1440px;
+    margin: 0 auto;
     height: 64px;
     padding: 0 32px;
     display: flex;
@@ -155,20 +161,18 @@ body {
 .hero__content {
     width: 100%;
     max-width: 1440px;
-    padding: 16px 32px 80px;
+    margin: 0 auto;
+    padding: 32px 32px 80px;
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 20px;
 }
 
-.hero__text,
-.hero__image {
-    flex: 1 1 0;
-    min-width: 0;
-}
-
 .hero__text {
+    flex: 1;
+    max-width: 600px;
+    min-width: 0;
     display: flex;
     flex-direction: column;
     gap: 24px;
@@ -194,7 +198,6 @@ body {
 
 .hero__actions {
     display: flex;
-    flex-wrap: wrap;
     gap: 16px;
     margin-top: 16px;
 }
@@ -203,6 +206,11 @@ body {
     padding: 13px 24px;
     font-size: 14px;
     line-height: 14px;
+}
+
+.hero__image {
+    flex: 1;
+    min-width: 0;
 }
 
 .hero__image img {
@@ -220,6 +228,7 @@ body {
 .solutions__content {
     width: 100%;
     max-width: 1440px;
+    margin: 0 auto;
     padding: 40px 32px 80px;
     display: flex;
     flex-direction: column;
@@ -303,6 +312,7 @@ body {
 .card__btn {
     margin: 0 12px;
     padding: 13px 24px;
+    text-align: center;
 }
 
 .footer {
@@ -313,7 +323,14 @@ body {
 .footer__content {
     width: 100%;
     max-width: 1440px;
+    margin: 0 auto;
     padding: 40px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.footer__row {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -340,6 +357,10 @@ body {
 
 .footer__legal a {
     text-decoration: underline;
+}
+
+.footer__legal-bottom {
+    display: none;
 }
 
 .footer__language {
@@ -372,19 +393,46 @@ body {
     }
 }
 
+@media screen and (max-width: 900px) {
+    .hero__content {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .hero__text,
+    .hero__image {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero__title {
+        font-size: 44px;
+        line-height: 48px;
+    }
+
+    .solutions__cards {
+        flex-direction: column;
+    }
+
+    .footer__legal-center {
+        display: none;
+    }
+
+    .footer__legal-bottom {
+        display: flex;
+    }
+}
+
 @media screen and (max-width: 765px) {
     .header__actions {
         display: none;
     }
 
-    .header__content {
-        padding-left: 24px;
-        padding-right: 24px;
-    }
-}
-
-@media screen and (max-width: 765px) {
-    .hero__content {
+    .header__content,
+    .hero__content,
+    .solutions__content,
+    .footer__content {
         padding-left: 24px;
         padding-right: 24px;
     }
@@ -392,78 +440,44 @@ body {
 
 @media screen and (max-width: 640px) {
     .hero__content {
-        padding: 16px 24px 64px;
+        padding: 24px 24px 64px;
     }
 
     .hero__actions {
         flex-direction: column;
-        align-items: stretch;
     }
 
-    .hero__title {
-        font-size: 32px;
-        line-height: 36px;
-        letter-spacing: -0.5px;
-    }
-}
-
-@media screen and (max-width: 360px) {
-    .hero__title {
-        font-size: 26px;
-        line-height: 29px;
-    }
-}
-
-@media screen and (max-width: 900px) {
-    .solutions__cards {
-        flex-direction: column;
-    }
-}
-
-@media screen and (max-width: 765px) {
-    .solutions__content {
-        padding-left: 24px;
-        padding-right: 24px;
-    }
-}
-
-@media screen and (max-width: 640px) {
+    .hero__title,
     .solutions__title {
         font-size: 32px;
         line-height: 36px;
         letter-spacing: -0.5px;
     }
-}
 
-@media screen and (max-width: 360px) {
-    .solutions__title {
-        font-size: 26px;
-        line-height: 29px;
-    }
-}
-
-@media screen and (max-width: 800px) {
-    .footer__content {
+    .footer__row {
         flex-direction: column;
         gap: 32px;
     }
-}
 
-@media screen and (max-width: 765px) {
-    .footer__content {
-        padding-left: 24px;
-        padding-right: 24px;
-    }
-}
-
-@media screen and (max-width: 480px) {
     .footer__social {
-        gap: 16px;
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .footer__legal-center {
+        display: flex;
+    }
+
+    .footer__legal-bottom {
+        display: none;
     }
 }
 
 @media screen and (max-width: 360px) {
-    .footer__social {
-        gap: 8px;
+    .hero__title,
+    .solutions__title {
+        font-size: 26px;
+        line-height: 29px;
     }
 }
