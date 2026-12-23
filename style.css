@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
 
-/* Reset y variables */
 * {
     padding: 0;
     margin: 0;
@@ -34,7 +33,6 @@ body {
     color: var(--white);
 }
 
-/* Botones */
 .btn {
     display: flex;
     align-items: center;
@@ -71,7 +69,6 @@ body {
     background-color: var(--light-300);
 }
 
-/* Header */
 .header {
     display: flex;
     justify-content: center;
@@ -156,7 +153,6 @@ body {
     gap: 12px;
 }
 
-/* Hero */
 .hero {
     display: flex;
     justify-content: center;
@@ -222,7 +218,6 @@ body {
     border-radius: 12px;
 }
 
-/* Soluciones */
 .solutions {
     display: flex;
     justify-content: center;
@@ -318,7 +313,6 @@ body {
     text-align: center;
 }
 
-/* Footer */
 .footer {
     display: flex;
     justify-content: center;
@@ -385,7 +379,6 @@ body {
     color: var(--text-muted);
 }
 
-/* Responsive */
 @media screen and (max-width: 1260px) {
     .header__nav,
     .header__search-desktop {
@@ -420,7 +413,6 @@ body {
         flex-direction: column;
     }
 
-    /* Footer */
     .footer__legal-center {
         display: none;
     }
@@ -468,7 +460,6 @@ body {
         gap: 8px;
     }
 
-    /* Footer */
     .footer__legal-bottom {
         display: none;
     }
