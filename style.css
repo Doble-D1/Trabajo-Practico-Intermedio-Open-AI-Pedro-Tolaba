@@ -212,6 +212,99 @@ body {
     border-radius: 12px;
 }
 
+.solutions {
+    display: flex;
+    justify-content: center;
+}
+
+.solutions__content {
+    width: 100%;
+    max-width: 1440px;
+    padding: 40px 32px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.solutions__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+}
+
+.solutions__title {
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 53px;
+    letter-spacing: -1px;
+}
+
+.solutions__description {
+    max-width: 560px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+}
+
+.solutions__cards {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+.card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 8px 8px 20px;
+    border-radius: 12px;
+    background-color: var(--dark-400);
+}
+
+.card__img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card__body {
+    flex: 1;
+    padding: 0 12px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card__title {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.card__subtitle {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.card__list {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.card__list li {
+    font-size: 13px;
+    line-height: 23px;
+}
+
+.card__btn {
+    margin: 0 12px;
+    padding: 13px 24px;
+}
+
 @media screen and (max-width: 1260px) {
     .header__nav,
     .header__search-desktop {
@@ -261,6 +354,34 @@ body {
 
 @media screen and (max-width: 360px) {
     .hero__title {
+        font-size: 26px;
+        line-height: 29px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .solutions__cards {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 765px) {
+    .solutions__content {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .solutions__title {
+        font-size: 32px;
+        line-height: 36px;
+        letter-spacing: -0.5px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .solutions__title {
         font-size: 26px;
         line-height: 29px;
     }
